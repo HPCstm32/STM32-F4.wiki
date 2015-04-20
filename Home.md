@@ -10,9 +10,11 @@ https://help.github.com/articles/generating-ssh-keys/
 
 # Build Procedure
 
-## For Mac OSX
+## Windows
 
-http://www.davidrojas.co.uk/stm32f3discovery-on-mac-os-x-using-eclipse-gcc-arm-and-openocd/ **需要等待驗證**
+## X(Fail) For Mac OSX
+
+http://www.davidrojas.co.uk/stm32f3discovery-on-mac-os-x-using-eclipse-gcc-arm-and-openocd/ **失敗** ...
 
 # HandBook
 
