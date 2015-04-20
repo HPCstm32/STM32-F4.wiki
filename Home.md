@@ -22,6 +22,10 @@ http://www.davidrojas.co.uk/stm32f3discovery-on-mac-os-x-using-eclipse-gcc-arm-a
 
 <https://github.com/HPCstm32/STM32-F4/blob/Yu-Ting_HandBook/example/README.md>
 
+# Project File Structure
+
+請參考 master branch 下的 README.md
+
 ### Finish
 
 * GPIO(LED)
