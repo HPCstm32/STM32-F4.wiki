@@ -22,12 +22,6 @@ https://help.github.com/articles/generating-ssh-keys/
 
 http://www.davidrojas.co.uk/stm32f3discovery-on-mac-os-x-using-eclipse-gcc-arm-and-openocd/ **失敗** ...
 
-# HandBook
-
-## Yu-Ting, Kao
-
-<https://github.com/HPCstm32/STM32-F4/blob/Yu-Ting_HandBook/example/README.md>
-
 # Project File Structure
 
 請參考 master branch 下的 README.md
