@@ -37,3 +37,4 @@ http://www.davidrojas.co.uk/stm32f3discovery-on-mac-os-x-using-eclipse-gcc-arm-a
 這邊有一些額外的範例資源
 
 * http://stm32f4-discovery.com/
+* http://stm32f4-discovery.com/2014/09/stm32f4-tutorials-one-place/
