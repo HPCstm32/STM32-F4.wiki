@@ -37,3 +37,9 @@ http://www.davidrojas.co.uk/stm32f3discovery-on-mac-os-x-using-eclipse-gcc-arm-a
 * GPIO (LED)
 * EXTI
 * SysTick
+ 
+# Resource
+
+這邊有一些額外的範例資源
+
+* http://stm32f4-discovery.com/
