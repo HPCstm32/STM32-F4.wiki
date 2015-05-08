@@ -39,3 +39,8 @@ http://www.davidrojas.co.uk/stm32f3discovery-on-mac-os-x-using-eclipse-gcc-arm-a
 * http://stm32f4-discovery.com/
 * http://stm32f4-discovery.com/category/stm32f4-2/
 * http://stm32f4-discovery.com/category/stm32f4-discovery-2/
+
+## SD Card
+
+* http://elm-chan.org/docs/mmc/mmc_e.html
+* http://elm-chan.org/fsw/ff/00index_e.html
